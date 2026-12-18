@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JN Cyber and Branding Services</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --panel: #121a2d;
+      --text: #f4f7ff;
+      --muted: #aab5ca;
+      --accent: #55f2c2;
+      --purple: #a78bfa;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid #ffffff18;
+      background: #0b1020eF;
+    }
+
+    nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand { font-weight: 800; font-size: 1.1rem; }
+    .brand span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .hero {
+      padding: 90px 0 80px;
+      background:
+        radial-gradient(ellipse at 80% 20%, #7c3aed33, transparent 40%),
+        radial-gradient(ellipse at 15% 70%, #14b88a22, transparent 40%);
+    }
+
+    .hero-content { max-width: 700px; }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-size: .8rem;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 7vw, 4.8rem);
+      line-height: 1.05;
+      margin: 16px 0;
+    }
+
+    h1 span { color: var(--accent); }
+
+    .hero p, .section-intro {
+      color: var(--muted);
+      max-width: 600px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      background: var(--accent);
+      color: #07120f;
+    }
+
+    .button.secondary {
+      color: var(--text);
+      background: transparent;
+      border: 1px solid #ffffff40;
+    }
+
+    section { padding: 68px 0; }
+
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 0 0 10px; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid #ffffff12;
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .card .icon { font-size: 1.8rem; }
+    .card p { color: var(--muted); margin-bottom: 0; }
+
+    .booking {
+      background: linear-gradient(120deg, #16322f, #21183d);
+      border: 1px solid #ffffff18;
+      border-radius: 18px;
+      padding: clamp(24px, 5vw, 48px);
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .details p { color: var(--muted); }
+
+    footer {
+      border-top: 1px solid #ffffff18;
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 12px; font-size: .85rem; }
+      .nav-links a:nth-child(2) { display: none; }
+      .hero { padding: 65px 0; }
+    }
+    .footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: right;
+  gap: 16px;
+}
+
+.footer-content a {
+  color: var(--accent);
+}
+
+@media (max-width: 500px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+  </style>
+</head>
+<body>
+  <header>
+     <nav class="container">
+      <a class="brand" href="#">JN <span>CYBER</span></a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#visit">Visit us</a>
+        <a href="#booking">Bookings</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="eyebrow">Cyber cafe and Branding</div>
+        <h1>bring all your services for us to nail them down<br> <span>WELCOME.</span></h1>
+        <p>
+          Welcome to JN Cyber and Branding Services. Get online, bring all your online services and dont forget the physical ones to.<br> We also do A3 and A4 printings in both bulky and soft work .
+        </p>
+        <div class="buttons">
+           <a class="button" href="#booking">Text by WhatsApp</a>
+          <a class="button secondary" href="#services">Explore services</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>What we offer</h2>
+        <p class="section-intro">A comfortable place to work, game, and get things done.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">💻</div>
+            <h3>Computer access</h3>
+            <p>Reliable computers and internet access for work, study, and browsing.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🎮</div>
+            <h3>Gaming sessions</h3>
+            <p>A spot for a fun gaming session with friends.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🎨</div>
+            <h3>Branding services</h3>
+            <p>Creative branding support for your business and projects.</p>
+          </article>
+          <artical class="card">
+            <h4>E-citizen Services</h3>
+              <p>We do all e-citizen services </p>
+    </section>
+
+    <section id="booking">
+      <div class="container">
+        <div class="booking">
+          <h2>Ready to book?</h2>
+          <p class="section-intro">
+            Message us on WhatsApp to ask about availability, service and reserve a computer
+            or gaming session.
+          </p>
+          <div class="buttons">
+            <a
+              class="button"
+              href="https://wa.me/254720146170?text=Hi%2C%20I%27d%20like%20to%20book%20a%20computer%20or%20gaming%20session."
+              target="_blank"
+              rel="noopener noreferrer"
+            >Book on WhatsApp</a>
+            <a class="button secondary" href="tel:+254720146170">Call us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <h2>Visit JN Cyber</h2>
+        <div class="details">
+          <div>
+            <h3>location</h3>
+            <p> wambiri road opposite castan centre racecourse </p>
+          </div>
+          <div>
+            <h3>Opening hours</h3>
+            <p>8AM-8PM FOR WEEK DAYS INCLUDING SURTADAY <br> 2PM-8PM FOR SUNDAYS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> JN Cyber and Branding Services
+    </div>
+     <div class="container">
+    © <span id="year"></span> JN Cyber and Branding Services<br>
+    <a href="josecyber73@gmail.com">josecyber73@gmail.com</a>
+  </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
