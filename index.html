@@ -1,148 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Makori Samuel Momanyi | IT Student Portal</title>
-    <meta
-      name="description"
-      content="Information Technology student portal for Makori Samuel Momanyi, a Bachelor of Information Technology student at Kisii University, Kenya."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body data-page="home">
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <div class="brand">
-          <span class="brand-mark">IT</span>
-          <span>Makori Samuel Momanyi</span>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Makori Samuel Momanyi, a first-year Bachelor of Information Technology student at Kisii University.">
+  <title>Makori Samuel Momanyi | IT Student</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2250%22 fill=%22%2310223d%22/><text x=%2250%22 y=%2264%22 text-anchor=%22middle%22 font-size=%2236%22 font-family=%22Arial%22 fill=%22white%22>SM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">SM</span>
+        <span>Makori Samuel</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Hello, I am</span>
+          <h1>Makori Samuel Momanyi</h1>
+          <p class="hero-role">Information Technology Student</p>
+          <p class="hero-summary">
+            A curious and motivated first-year student at Kisii University, building skills in web development,
+            software, networking, cybersecurity, and graphic design. I enjoy turning ideas into practical
+            digital solutions and learning by creating.
+          </p>
+          <div class="cta-row">
+            <a class="button primary" href="#projects">View my projects</a>
+            <a class="button secondary" href="#cv">View my CV</a>
+          </div>
         </div>
-        <nav class="main-nav">
-          <a href="#about">About</a>
-          <a href="#study">Study Areas</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#resources">Resources</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <a class="nav-button" href="admin.html">Admin</a>
+
+        <div class="portrait-wrap reveal" aria-label="Professional photograph placeholder">
+          <div class="portrait">
+            <span>SM</span>
+          </div>
+          <span class="portrait-label">Professional photo</span>
+        </div>
       </div>
-    </header>
+    </section>
 
-    <main>
-      <section class="hero">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <span class="eyebrow">Bachelor of Information Technology</span>
-            <h1 id="heroTitle">Makori Samuel Momanyi</h1>
-            <p id="heroSubtitle">
-              Passionate about technology, software development, networking,
-              cybersecurity, and digital problem solving at Kisii University.
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">About Me</span>
+          <h2>Learning today, building for tomorrow</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <p>
+              I am currently pursuing a Bachelor of Science in Information Technology at Kisii University.
+              My academic journey is helping me develop strong foundations in computing, logical thinking,
+              communication, and digital problem-solving.
             </p>
-            <div class="cta-row">
-              <a href="#projects" class="button primary">Explore Projects</a>
-              <a href="#study" class="button secondary">Study Areas</a>
-            </div>
-            <ul class="hero-mini-stats" id="heroStats"></ul>
+            <p>
+              I am interested in web development, programming, graphic design, cybersecurity, networking,
+              and technology support. I aim to grow into a versatile technology professional who can create
+              useful systems and help people use digital tools confidently.
+            </p>
           </div>
-
-          <div class="hero-panel">
-            <div class="card profile-card">
-              <div class="profile-topline">Student profile</div>
-              <h3 id="profileName">Makori Samuel Momanyi</h3>
-              <p id="profileSchool">Kisii University, Kenya</p>
-              <div class="profile-tags" id="profileTags"></div>
-            </div>
+          <div class="goal-grid reveal">
+            <article>
+              <span>01</span>
+              <h3>My background</h3>
+              <p>A first-year IT student with a growing interest in practical technology and digital creativity.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>My ambition</h3>
+              <p>To become a skilled professional in software development and digital innovation.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>My goals</h3>
+              <p>Build strong technical skills, complete meaningful projects, and earn industry-recognized qualifications.</p>
+            </article>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="about" class="section light-section">
-        <div class="container section-head">
-          <span class="section-kicker">About</span>
-          <h2>My IT journey</h2>
+    <section class="section section-tinted" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Education</span>
+          <h2>Academic journey</h2>
         </div>
-        <div class="container two-col">
+        <article class="timeline-card reveal">
+          <div class="timeline-date">2025 — Present</div>
           <div>
-            <p id="aboutText">
-              I am a Bachelor of Information Technology student at Kisii University,
-              currently building knowledge in programming, software development,
-              computer networking, cybersecurity, data handling, and digital
-              innovation. I enjoy learning, solving problems, and turning ideas into
-              practical technology solutions.
-            </p>
-            <p id="aboutTextTwo">
-              My goal is to grow into a professional who can design systems, support
-              users, secure networks, and create software that makes daily work easier
-              and more efficient.
-            </p>
+            <p class="institution">Kisii University</p>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>First-year student developing foundations in information technology, computing, programming, and digital systems.</p>
           </div>
-          <div class="stat-grid" id="impactStats"></div>
-        </div>
-      </section>
+        </article>
+        <article class="timeline-card reveal">
+          <div class="timeline-date">Completed</div>
+          <div>
+            <p class="institution">Additional learning</p>
+            <h3>Driving and basic computer lessons</h3>
+            <p>I have completed driving instruction and basic computer lessons. Computer certificate documentation is currently not available.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-      <section id="study" class="section">
-        <div class="container section-head center-align">
-          <span class="section-kicker">Study Areas</span>
-          <h2>Core information technology areas</h2>
-        </div>
-        <div class="container card-grid" id="studyCards"></div>
-      </section>
-
-      <section id="skills" class="section light-section">
-        <div class="container section-head center-align">
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
           <span class="section-kicker">Skills</span>
-          <h2>Technologies I’m learning</h2>
+          <h2>What I am learning and practising</h2>
         </div>
-        <div class="container skills-wrap" id="skillsList"></div>
-      </section>
-
-      <section id="projects" class="section">
-        <div class="container section-head center-align">
-          <span class="section-kicker">Projects</span>
-          <h2>Project ideas and practical work</h2>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><span class="skill-icon">01</span><h3>Computer Literacy</h3><p>Operating systems, basic office applications, file management, and digital productivity.</p></article>
+          <article class="skill-card reveal"><span class="skill-icon">02</span><h3>Web Development</h3><p>Building responsive websites with HTML, CSS, JavaScript, and modern layouts.</p></article>
+          <article class="skill-card reveal"><span class="skill-icon">03</span><h3>Programming</h3><p>Learning programming fundamentals, logic, algorithms, and problem-solving techniques.</p></article>
+          <article class="skill-card reveal"><span class="skill-icon">04</span><h3>Graphic Design</h3><p>Creating clear and engaging visual layouts for digital platforms and presentation materials.</p></article>
+          <article class="skill-card reveal"><span class="skill-icon">05</span><h3>Communication</h3><p>Explaining ideas clearly, collaborating with others, and listening carefully to users.</p></article>
+          <article class="skill-card reveal"><span class="skill-icon">06</span><h3>Problem Solving</h3><p>Breaking challenges into manageable steps and finding practical, reliable solutions.</p></article>
         </div>
-        <div class="container project-grid" id="projectList"></div>
-      </section>
+      </div>
+    </section>
 
-      <section id="resources" class="section light-section">
-        <div class="container section-head center-align">
-          <span class="section-kicker">Resources</span>
-          <h2>Learning resources</h2>
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">My Projects</span>
+          <h2>Selected practical work</h2>
         </div>
-        <div class="container resource-grid" id="resourceList"></div>
-      </section>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-number">01</div>
+            <div class="project-content">
+              <span class="project-type">Web Development</span>
+              <h3>JN Cyber Café Website</h3>
+              <p>A responsive business website created for a cybercafé to present services and help customers understand available offerings.</p>
+              <a href="https://github.com/presentersam2005/presentersam-jncyber" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-number">02</div>
+            <div class="project-content">
+              <span class="project-type">Personal Portfolio</span>
+              <h3>This Portfolio Website</h3>
+              <p>A responsive personal website designed to showcase my background, studies, skills, goals, projects, and contact information.</p>
+              <a href="https://github.com/presentersam2005/makori-samuel-momanyi" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section id="contact" class="section contact-section">
-        <div class="container section-head center-align">
-          <span class="section-kicker">Contact</span>
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Achievements & Certificates</span>
+          <h2>Learning milestones</h2>
+        </div>
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <span>01</span>
+            <h3>Bachelor of IT — In Progress</h3>
+            <p>Currently studying a Bachelor of Science in Information Technology at Kisii University.</p>
+          </article>
+          <article class="achievement-card reveal">
+            <span>02</span>
+            <h3>Driving and Computer Lessons</h3>
+            <p>Completed practical training in driving and foundational computer use.</p>
+          </article>
+          <article class="achievement-card reveal">
+            <span>03</span>
+            <h3>Future Certificates</h3>
+            <p>Certificate, award, and training sections are ready to display as new achievements are completed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section" id="cv">
+      <div class="container cv-card reveal">
+        <div>
+          <span class="section-kicker">My CV / Resume</span>
+          <h2>Want the complete picture?</h2>
+          <p>Download a PDF copy of my CV for more detail about my qualifications and experience.</p>
+        </div>
+        <a class="button cv-button" href="#" onclick="alert('CV PDF placeholder — add your CV file to enable download.'); return false;">Download CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Contact Me</span>
           <h2>Let’s connect</h2>
         </div>
-        <div class="container contact-card">
-          <div>
-            <h3>Student contact</h3>
-            <p id="contactSummary">
-              Reach out for collaborations, projects, learning discussions, or academic opportunities.
-            </p>
-          </div>
-          <div class="contact-items" id="contactItems"></div>
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <span>Email</span>
+            <a href="mailto:samuelmomanyi709@gmail.com">samuelmomanyi709@gmail.com</a>
+          </article>
+          <article class="contact-card reveal">
+            <span>LinkedIn</span>
+            <a href="#" onclick="alert('LinkedIn placeholder — add your profile link here.'); return false;">Add profile link</a>
+          </article>
+          <article class="contact-card reveal">
+            <span>GitHub</span>
+            <a href="https://github.com/presentersam2005" target="_blank" rel="noreferrer">presentersam2005</a>
+          </article>
         </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-wrap">
-        <p>© <span id="footerYear"></span> Makori Samuel Momanyi</p>
-        <a href="admin.html">Admin Portal</a>
       </div>
-    </footer>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
-  </body>
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Makori Samuel Momanyi</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
 </html>
