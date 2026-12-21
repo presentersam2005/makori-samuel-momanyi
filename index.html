@@ -18,9 +18,10 @@
         <span class="brand-mark">SM</span>
         <span>Makori Samuel</span>
       </a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+      <label class="menu-button" for="menu-toggle" aria-hidden="true">
         <span></span><span></span><span></span>
-      </button>
+      </label>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#education">Education</a>
@@ -203,7 +204,7 @@
           <h2>Want the complete picture?</h2>
           <p>Download a PDF copy of my CV for more detail about my qualifications and experience.</p>
         </div>
-        <a class="button cv-button" href="#" onclick="alert('CV PDF placeholder — add your CV file to enable download.'); return false;">Download CV <span aria-hidden="true">↓</span></a>
+        <span class="button cv-button" aria-label="CV download placeholder">CV coming soon <span aria-hidden="true">↓</span></span>
       </div>
     </section>
 
@@ -220,7 +221,7 @@
           </article>
           <article class="contact-card reveal">
             <span>LinkedIn</span>
-            <a href="#" onclick="alert('LinkedIn placeholder — add your profile link here.'); return false;">Add profile link</a>
+            <span class="placeholder-text">Add your LinkedIn link</span>
           </article>
           <article class="contact-card reveal">
             <span>GitHub</span>
@@ -233,10 +234,9 @@
 
   <footer class="site-footer">
     <div class="container footer-wrap">
-      <p>© <span id="year"></span> Makori Samuel Momanyi</p>
+      <p>© 2026 Makori Samuel Momanyi</p>
       <a href="#home">Back to top ↑</a>
     </div>
   </footer>
-  <script src="script.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Makori Samuel Momanyi — Personal Portfolio
 
-A responsive personal website for Makori Samuel Momanyi, a first-year Bachelor of Science in Information Technology student at Kisii University.
+A responsive personal website for Makori Samuel Momanyi, a first-year Bachelor of Science in Information Technology student at Kisii University. The site uses only HTML and CSS.
 
 ## Sections
 
@@ -15,13 +15,7 @@ A responsive personal website for Makori Samuel Momanyi, a first-year Bachelor o
 
 ## Run locally
 
-Open `index.html` directly in a browser, or run a local server:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
+Open `index.html` directly in a browser.
 
 ## Deploy with GitHub Pages
 
